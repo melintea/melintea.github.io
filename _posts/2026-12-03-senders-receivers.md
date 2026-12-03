@@ -1,9 +1,7 @@
 ---
 layout: post
-title: External Polymorphism
+title: Senders receivers
 ---
-
-(K. Iglberger)
 
 ![_config.yml]({{ site.baseurl }}/images/stdexec_core.png)
 ![_config.yml]({{ site.baseurl }}/images/stdexec_models.png)
