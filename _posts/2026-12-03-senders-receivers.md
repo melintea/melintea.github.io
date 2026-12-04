@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Senders receivers
+title: Senders Receivers
 ---
 
 ![_config.yml]({{ site.baseurl }}/images/stdexec_core.png)
